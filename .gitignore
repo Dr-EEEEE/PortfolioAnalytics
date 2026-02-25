@@ -1,0 +1,26 @@
+# Python bytecode and cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# IDE configurations
+.idea/
+.vscode/
+
+# Data storage
+data/*.csv
+*.log
+
+# Reports and output
+reports/*.pdf
+reports/*.txt
+
+# Allow specific visualizations for README display
+!reports/growth_comparison.png
+!reports/brk_factor_analysis.png
